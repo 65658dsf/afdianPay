@@ -1,0 +1,10 @@
+{
+    "host": "localhost",
+    "user": "afdianpay",
+    "password": "123789456a",
+    "database": "afdianpay",
+    "port": 3306,
+    "charset": "utf8mb4",
+    "cursorclass": "DictCursor",
+    "autocommit": true
+}
